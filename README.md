@@ -1,3 +1,61 @@
-# pollindex-hub
+# PollIndex Hub
 
-pollindex's `-hub` — where the community's issues live.
+The community home of **PollIndex** — the bilingual, offline-first PWA
+that catalogues every Pollinations resource: models, agents,
+applications.
+
+This repository is not the app — the app and its code live at
+[fabricetayou/pollindex](https://github.com/fabricetayou/pollindex).
+This is where the community's word lives: **bug reports, feedback and
+feature requests are all welcome here, as issues.**
+
+## What PollIndex does
+
+A Progressive Web App that turns the public Pollinations sources into a
+browsable catalogue, stored on your device:
+
+- **Models and agents** — a field-by-field search panel (owner,
+  category, input/output modalities, capabilities, creation dates…),
+  result cards, and a detail view exposing every field of the source.
+- **Applications** — the app of the week and the full community
+  directory, in plain lists.
+- **Offline first** — the three public Pollinations sources are fetched
+  and stored in IndexedDB on the device (every 2 hours by default,
+  resumed when the network returns); the catalogue keeps reading
+  offline, in the browser or installed as an app.
+- **Bilingual** — the interface opens in English by default; French is
+  one click away, and the chosen language persists in the URL.
+
+## Where it stands
+
+PollIndex is young — a functional proof of concept, submitted to the
+community for review. On its way: the applications gain their own
+search, cards and views, like the models and agents already have.
+Planned next: the statistics home, the user menu (sign-in with a
+Pollinations key), sync and display options, key consumption, online
+test pages for the tools.
+
+The public roadmap — what already lives, what is planned, what is
+anticipated — lives at
+[`specs/TODO.md`](https://github.com/fabricetayou/pollindex/blob/dev/specs/TODO.md)
+in the app repository.
+
+The anticipated ideas are open on purpose: export of search results
+(JSON, CSV, Excel, PDF), personal collections, community feedback and
+ratings on each resource. If one of them matters to you, say so here —
+the community's word weighs on what becomes of them.
+
+## Say your word
+
+Open an issue for anything: a bug you hit, something the catalogue
+should show and does not, a feature you wish existed. Helpful details
+to include:
+
+- what you did, what you expected, what happened instead;
+- your browser and device — or “installed as a PWA”, if that is how
+  you run it;
+- whether you were online or offline when it happened.
+
+PollIndex is an independent community project around
+[pollinations.ai](https://pollinations.ai) — the app repository holds
+the code, this hub holds the conversation.

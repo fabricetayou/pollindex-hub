@@ -8,7 +8,7 @@ internal, in the French `specs/` of the app repository. The anticipated
 entries are explorations, not commitments: their implementation is not
 yet planned, and the discussion is open.
 
-Last updated: 2026-12-25.
+Last updated: 2026-12-26.
 
 ## What already lives
 
@@ -58,6 +58,12 @@ Last updated: 2026-12-25.
   included.
 - **The audio and video try pages** — the try section grows: audio
   generation and video generation, online, on the same BYOP balance.
+- **The localized content** — the resources' own words join the two
+  languages of the interface: the localizable content of the
+  catalogue — the descriptions, up to the models' — harvested,
+  translated and served by a dedicated pipeline, then carried to
+  the device by the sync; the total size of the local data, plain
+  to see.
 - **More languages** — the localization grows beyond French and
   English.
 

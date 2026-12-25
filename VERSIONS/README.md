@@ -10,6 +10,7 @@ and the two names never meet here. This folder is the community face
 of what shipped; the fine-grained tracking stays internal, in the
 app repository's French `specs/`.
 
+- [`0.7.0`](0.7.0.md) — the localization pipeline
 - [`0.6.0`](0.6.0.md) — the try pages (text, images)
 - [`0.5.0`](0.5.0.md) — the Pollinations sign-in
 - [`0.4.0`](0.4.0.md) — the dressing of models and agents

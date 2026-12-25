@@ -42,6 +42,13 @@ Last updated: 2026-12-26.
 - **The applications dressing** — the app of the week and the
   directory join the models and agents: their search, their cards,
   their views.
+- **The localized content** — the resources' own words join the two
+  languages of the interface: the localizable content of the
+  catalogue — the descriptions, up to the models' — now flows
+  through its dedicated pipeline: an hourly harvest lifting the
+  changed ones into the database, an hourly translation carrying
+  them to French. The sync fusion that carries them to the device
+  comes next, with the total size of the local data, plain to see.
 
 ## Planned
 
@@ -58,12 +65,6 @@ Last updated: 2026-12-26.
   included.
 - **The audio and video try pages** — the try section grows: audio
   generation and video generation, online, on the same BYOP balance.
-- **The localized content** — the resources' own words join the two
-  languages of the interface: the localizable content of the
-  catalogue — the descriptions, up to the models' — harvested,
-  translated and served by a dedicated pipeline, then carried to
-  the device by the sync; the total size of the local data, plain
-  to see.
 - **More languages** — the localization grows beyond French and
   English.
 

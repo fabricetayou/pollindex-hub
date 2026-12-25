@@ -1,0 +1,18 @@
+# VERSIONS
+
+The public release history of the **PollIndex** app — one file per
+release, named after its version number, the latest shipping first.
+Each file tells what the release brought, in plain words.
+
+The folder is named `VERSIONS`, not `CHANGELOG` — deliberately: the
+CHANGELOG name belongs to the internal store of the project family,
+and the two names never meet here. This folder is the community face
+of what shipped; the fine-grained tracking stays internal, in the
+app repository's French `specs/`.
+
+- [`0.6.0`](0.6.0.md) — the try pages (text, images)
+- [`0.5.0`](0.5.0.md) — the Pollinations sign-in
+- [`0.4.0`](0.4.0.md) — the dressing of models and agents
+- [`0.3.0`](0.3.0.md) — the synchronization
+- [`0.2.0`](0.2.0.md) — the application foundation
+- [`0.1.0`](0.1.0.md) — the project tracking, the repository's birth

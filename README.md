@@ -37,7 +37,9 @@ sync and display options, key consumption, online test pages for the
 tools.
 
 The public roadmap — what already lives, what is planned, what is
-anticipated — lives in this repository, at [`TODO.md`](TODO.md).
+anticipated — lives in this repository, at [`TODO.md`](TODO.md). The
+public release history — what each version of the app brought, one
+file per release — lives at [`VERSIONS/`](VERSIONS/).
 
 The anticipated ideas are open on purpose: export of search results
 (JSON, CSV, Excel, PDF), personal collections, community feedback and

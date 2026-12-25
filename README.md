@@ -31,14 +31,13 @@ browsable catalogue, stored on your device:
 PollIndex is young — a functional proof of concept, submitted to the
 community for review. On its way: the applications gain their own
 search, cards and views, like the models and agents already have.
-Planned next: the statistics home, the user menu (sign-in with a
-Pollinations key), sync and display options, key consumption, online
-test pages for the tools.
+Planned next: the statistics home, the user menu (sign-in with
+Pollinations — visitors use their own balance, no key ever pasted),
+sync and display options, key consumption, online test pages for the
+tools.
 
 The public roadmap — what already lives, what is planned, what is
-anticipated — lives at
-[`specs/TODO.md`](https://github.com/fabricetayou/pollindex/blob/dev/specs/TODO.md)
-in the app repository.
+anticipated — lives in this repository, at [`TODO.md`](TODO.md).
 
 The anticipated ideas are open on purpose: export of search results
 (JSON, CSV, Excel, PDF), personal collections, community feedback and

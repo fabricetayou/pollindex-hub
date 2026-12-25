@@ -30,11 +30,14 @@ browsable catalogue, stored on your device:
 
 PollIndex is young — a functional proof of concept, submitted to the
 community for review. On its way: the applications gain their own
-search, cards and views, like the models and agents already have.
-Planned next: the statistics home, the user menu (sign-in with
-Pollinations — visitors use their own balance, no key ever pasted),
-sync and display options, key consumption, online test pages for the
-tools.
+search, cards and views, like the models and agents already have;
+and the localized content grows — the resources' own words (the
+descriptions, up to the models') are being harvested, translated and
+carried to the two languages of the interface. Planned next: the
+statistics home, the user menu (sign-in with Pollinations — visitors
+use their own balance, no key ever pasted), sync and display
+options, key consumption, and the audio and video try pages to join
+the text and image ones.
 
 The public roadmap — what already lives, what is planned, what is
 anticipated — lives in this repository, at [`TODO.md`](TODO.md). The

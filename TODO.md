@@ -25,6 +25,17 @@ Last updated: 2026-12-25.
   the version and the release date at the footer, the language kept
   persistent in the URL — the interface opening in English by default,
   French one click away.
+- **The Pollinations sign-in** — the official connect flow (BYOP) on
+  the home page: the app presents itself with its app key, each
+  visitor signs in to their own Pollinations account and spends from
+  their own balance; no key is ever pasted — as a guest, the full
+  catalogue remains.
+- **The try pages (text, images)** — “Try” replaces “Tests”: a prompt
+  and a model per page, the models served from the synced catalogue;
+  connected, every try spends the visitor’s own balance (BYOP) — the
+  text page also serves guests on the anonymous tier, the image page
+  asks for the sign-in (the platform requires a key). Alpha — audio
+  and video pages will join over the coming releases.
 
 ## In progress
 
@@ -36,19 +47,17 @@ Last updated: 2026-12-25.
 
 - **Statistics** — the home gains the detailed statistics of the
   platform, fed by the synchronized data.
-- **The user menu — signing in with Pollinations** — the official
-  connect flow: the app presents itself with its app key, each
-  visitor signs in to their own Pollinations account and spends from
-  their own balance; no key is ever pasted. Without signing in, the
-  guest stays; the menu carries the options, saved in the app.
+- **The user menu** — the signed-in account taking the guest’s place
+  at the header, the menu carrying the options, saved in the app
+  (the sign-in itself already lives).
 - **Synchronization options** — the interval, ruled from the user
   menu (2-hour default).
 - **Display options** — the card fields become configurable: fields
   locked, fields added.
 - **Key consumption** — the key information view, the detailed usage
   included.
-- **The test pages** — putting the tools to the test, online: text
-  (completion, responses), images, audio, video.
+- **The audio and video try pages** — the try section grows: audio
+  generation and video generation, online, on the same BYOP balance.
 - **More languages** — the localization grows beyond French and
   English.
 

@@ -8,7 +8,7 @@ internal, in the French `specs/` of the app repository. The anticipated
 entries are explorations, not commitments: their implementation is not
 yet planned, and the discussion is open.
 
-Last updated: 2026-12-26.
+Last updated: 2026-12-27.
 
 ## What already lives
 
@@ -34,8 +34,11 @@ Last updated: 2026-12-26.
   and a model per page, the models served from the synced catalogue;
   connected, every try spends the visitor’s own balance (BYOP) — the
   text page also serves guests on the anonymous tier, the image page
-  asks for the sign-in (the platform requires a key). Alpha — audio
-  and video pages will join over the coming releases.
+  asks for the sign-in (the platform requires a key). The text list
+  also carries the **agents** in their own group — the chat endpoint
+  serves them exactly like the models — and every model or agent view
+  links its try page, the model preselected. Alpha — audio and video
+  pages will join over the coming releases.
 
 ## In progress
 
@@ -44,11 +47,13 @@ Last updated: 2026-12-26.
   their views.
 - **The localized content** — the resources' own words join the two
   languages of the interface: the localizable content of the
-  catalogue — the descriptions, up to the models' — now flows
-  through its dedicated pipeline: an hourly harvest lifting the
-  changed ones into the database, an hourly translation carrying
-  them to French. The sync fusion that carries them to the device
-  comes next, with the total size of the local data, plain to see.
+  catalogue — the descriptions, up to the models' — flows through
+  its dedicated pipeline: an hourly harvest lifting the changed
+  ones into the database, an hourly translation carrying them to
+  French (the queue flowing), and the sync fusion carrying them to
+  the device — the French descriptions join the catalogue views,
+  and the sync panel shows the localized count and the total size
+  of the local data, plain to see.
 
 ## Planned
 

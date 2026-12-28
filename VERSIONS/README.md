@@ -10,6 +10,7 @@ and the two names never meet here. This folder is the community face
 of what shipped; the fine-grained tracking stays internal, in the
 app repository's French `specs/`.
 
+- [`0.9.0`](0.9.0.md) — the language of the sync, and audio & video tries
 - [`0.8.0`](0.8.0.md) — the merging harvest and the agents at the try pages
 - [`0.7.1`](0.7.1.md) — the harvest repair and the busy-model retry
 - [`0.7.0`](0.7.0.md) — the localization pipeline

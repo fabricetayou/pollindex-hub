@@ -8,7 +8,7 @@ internal, in the French `specs/` of the app repository. The anticipated
 entries are explorations, not commitments: their implementation is not
 yet planned, and the discussion is open.
 
-Last updated: 2026-12-27.
+Last updated: 2026-12-28.
 
 ## What already lives
 
@@ -18,7 +18,11 @@ Last updated: 2026-12-27.
 - **The synchronization** — the three Pollinations sources fetched and
   stored on the device (IndexedDB): models and agents, the app of the
   week, the full directory; a 2-hour default interval, resumption
-  when the network returns.
+  when the network returns. The harvest is focused on the chosen
+  language — the localized descriptions of the interface's own tongue
+  alone are kept (the source tongue holds none: its words already
+  serve), the total weight follows; switching the language warns that
+  the next sync will run for the newly chosen one.
 - **The applications, in lists** — the app of the week and the
   community directory, plainly readable offline.
 - **The PWA shell** — installable, precached; the PollIndex identity,
@@ -30,15 +34,16 @@ Last updated: 2026-12-27.
   visitor signs in to their own Pollinations account and spends from
   their own balance; no key is ever pasted — as a guest, the full
   catalogue remains.
-- **The try pages (text, images)** — “Try” replaces “Tests”: a prompt
-  and a model per page, the models served from the synced catalogue;
+- **The try pages (text, images, audio, video)** — “Try” replaces
+  “Tests”: a prompt and a model per page (a text, a model and a voice
+  for the speech), the models served from the synced catalogue;
   connected, every try spends the visitor’s own balance (BYOP) — the
-  text page also serves guests on the anonymous tier, the image page
-  asks for the sign-in (the platform requires a key). The text list
-  also carries the **agents** in their own group — the chat endpoint
-  serves them exactly like the models — and every model or agent view
-  links its try page, the model preselected. Alpha — audio and video
-  pages will join over the coming releases.
+  text page also serves guests on the anonymous tier, the image,
+  audio and video pages ask for the sign-in (the platform requires a
+  key). The text list also carries the **agents** in their own group
+  (the chat endpoint serves them exactly like the models), and every
+  model or agent view links its try page, the model preselected.
+  Alpha.
 
 ## In progress
 
@@ -51,9 +56,10 @@ Last updated: 2026-12-27.
   its dedicated pipeline: an hourly harvest lifting the changed
   ones into the database, an hourly translation carrying them to
   French (the queue flowing), and the sync fusion carrying them to
-  the device — the French descriptions join the catalogue views,
-  and the sync panel shows the localized count and the total size
-  of the local data, plain to see.
+  the device, focused on the chosen language: the French
+  descriptions join the catalogue views, and the sync panel shows
+  the localized count and the total size of the local data, plain
+  to see.
 
 ## Planned
 
@@ -62,14 +68,13 @@ Last updated: 2026-12-27.
 - **The user menu** — the signed-in account taking the guest’s place
   at the header, the menu carrying the options, saved in the app
   (the sign-in itself already lives).
-- **Synchronization options** — the interval, ruled from the user
-  menu (2-hour default).
+- **Synchronization options** — the interval and the language scope,
+  ruled from the user menu (2-hour default, the chosen language by
+  default — the engine already holds both).
 - **Display options** — the card fields become configurable: fields
   locked, fields added.
 - **Key consumption** — the key information view, the detailed usage
   included.
-- **The audio and video try pages** — the try section grows: audio
-  generation and video generation, online, on the same BYOP balance.
 - **More languages** — the localization grows beyond French and
   English.
 

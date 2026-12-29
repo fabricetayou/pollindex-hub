@@ -1,0 +1,14 @@
+# The chooser of the issues — the forms it carries, the doors it
+# holds open elsewhere. Blank issues close: every word has a form,
+# the general word catches the rest.
+blank_issues_enabled: false
+contact_links:
+  - name: The PollIndex app
+    url: https://pollindex.vercel.app
+    about: Use the catalogue live — the models, the agents, the applications, the try pages.
+  - name: Submit an app to the Pollinations directory
+    url: https://github.com/pollinations/pollinations/issues/new?template=app-submission.yml
+    about: An application missing from the directory entirely joins it upstream — the submission form lives on the pollinations repository.
+  - name: Pollinations platform issues
+    url: https://github.com/pollinations/pollinations/issues
+    about: The platform's own troubles — the API, a model, the service — live upstream; the catalogue only mirrors them.

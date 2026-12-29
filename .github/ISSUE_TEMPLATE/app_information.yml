@@ -1,0 +1,51 @@
+name: Application information
+description: Bring an application's information to the catalogue — a wrong field, a stale one, a change worth carrying.
+title: "[App] "
+labels: ["app information"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The catalogue syncs the public Pollinations sources — the app
+        of the week and the full directory — and what the sync cannot
+        see, or got wrong, belongs here. The two sources join by the
+        application's URL: the exact address matters more than the
+        name. An application missing from the directory entirely joins
+        it upstream — the submission form lives among the chooser's
+        links.
+  - type: input
+    id: app-name
+    attributes:
+      label: The application's name
+    validations:
+      required: true
+  - type: input
+    id: app-url
+    attributes:
+      label: The application's URL
+      description: The address the catalogue joins on — exact, please.
+      placeholder: https://…
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: What brings you
+      options:
+        - A field is wrong or stale — owner, category, platform, language, repository…
+        - A change worth carrying — new owner, new address, gone…
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: information
+    attributes:
+      label: The information itself
+      description: What you know, as you know it — owner, category, platform, languages, BYOP, repository, description, dates.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where the truth lives
+      description: A link, a screenshot, an upstream page — where the information can be checked.

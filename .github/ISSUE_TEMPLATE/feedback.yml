@@ -1,0 +1,20 @@
+name: Your word
+description: The general word — feedback, a question, something the other forms did not catch.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Any word counts — a general impression, a question, an idea
+        too young for a form. The community's word weighs on what
+        PollIndex becomes.
+  - type: textarea
+    id: word
+    attributes:
+      label: Your word
+    validations:
+      required: true
+  - type: textarea
+    id: touches
+    attributes:
+      label: Where it touches, if anywhere
+      description: The models, the agents, the applications, the try pages, the app, the hub — or nowhere in particular.

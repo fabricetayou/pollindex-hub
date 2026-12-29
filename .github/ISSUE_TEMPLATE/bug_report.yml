@@ -1,0 +1,48 @@
+name: Bug report
+description: Something broke — the app did not do what it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the word that fixes things. The details weigh
+        more than you think — what you did, what you expected, what
+        happened instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The path another visitor can walk to meet the same bug.
+      placeholder: |
+        1. Open PollIndex…
+        2. Filter by…
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: surroundings
+    attributes:
+      label: The app's surroundings
+      description: Your browser and device — or “installed as a PWA”, if that is how you run it; whether you were online or offline; the interface language (English or French).
+      placeholder: e.g. Firefox on Ubuntu, online, French interface
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: The app's version
+      description: Shown at the footer of every page — with its release date.
+      placeholder: e.g. 0.10.0
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: A screenshot, the resource you were viewing (a model, an agent, an application), the page's address — whatever helps.

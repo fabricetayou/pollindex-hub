@@ -61,6 +61,13 @@ to include:
   you run it;
 - whether you were online or offline when it happened.
 
+The issue forms guide the way — [pick the one that fits](https://github.com/fabricetayou/pollindex-hub/issues/new/choose):
+a bug, a feature, an application's information, a line of the docs,
+or the general word. The house rules live at
+[`CONTRIBUTING.md`](CONTRIBUTING.md) — the guide GitHub itself shows
+at the foot of a new issue. French is welcome too: the app is
+bilingual, the maintainer reads both.
+
 PollIndex is an independent community project around
 [pollinations.ai](https://pollinations.ai) — the app repository holds
 the code, this hub holds the conversation.

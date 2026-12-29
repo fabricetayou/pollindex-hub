@@ -8,7 +8,7 @@ internal, in the French `specs/` of the app repository. The anticipated
 entries are explorations, not commitments: their implementation is not
 yet planned, and the discussion is open.
 
-Last updated: 2026-12-28.
+Last updated: 2026-12-29.
 
 ## What already lives
 
@@ -23,8 +23,14 @@ Last updated: 2026-12-28.
   alone are kept (the source tongue holds none: its words already
   serve), the total weight follows; switching the language warns that
   the next sync will run for the newly chosen one.
-- **The applications, in lists** — the app of the week and the
-  community directory, plainly readable offline.
+- **The applications, dressed** — the app of the week and the community
+  directory join the models and agents: their field-by-field search
+  panel serving both pools (owner, category, platform, language, BYOP,
+  GitHub repository, submitted dates), their cards (the weekly's rank,
+  requests and last seen; the directory's presence suite — top of the
+  week, BYOP, repository, stars, requests over 24 h), their views of
+  every source field — the two sources joined by their URL, bilingual,
+  offline.
 - **The PWA shell** — installable, precached; the PollIndex identity,
   the version and the release date at the footer, the language kept
   persistent in the URL — the interface opening in English by default,
@@ -47,9 +53,6 @@ Last updated: 2026-12-28.
 
 ## In progress
 
-- **The applications dressing** — the app of the week and the
-  directory join the models and agents: their search, their cards,
-  their views.
 - **The localized content** — the resources' own words join the two
   languages of the interface: the localizable content of the
   catalogue — the descriptions, up to the models' — flows through

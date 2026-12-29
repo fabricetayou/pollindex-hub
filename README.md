@@ -18,7 +18,9 @@ browsable catalogue, stored on your device:
   category, input/output modalities, capabilities, creation dates…),
   result cards, and a detail view exposing every field of the source.
 - **Applications** — the app of the week and the full community
-  directory, in plain lists.
+  directory, with the same search panel (owner, category, platform,
+  language, BYOP, GitHub repository, submitted dates), cards and detail
+  views of every source field — the two sources joined by their URL.
 - **Offline first** — the three public Pollinations sources are fetched
   and stored in IndexedDB on the device (every 2 hours by default,
   resumed when the network returns); the catalogue keeps reading
@@ -29,16 +31,14 @@ browsable catalogue, stored on your device:
 ## Where it stands
 
 PollIndex is young — a functional proof of concept, submitted to the
-community for review. On its way: the applications gain their own
-search, cards and views, like the models and agents already have;
-and the localized content grows — the resources' own words (the
-descriptions, up to the models') are being harvested, translated and
-carried to the two languages of the interface. Planned next: the
-statistics home, the user menu (sign-in with Pollinations — visitors
-use their own balance, no key ever pasted), sync and display
-options, and key consumption. The try section already serves all
-four pages — text, images, audio and video, in alpha, all on the
-visitor's own balance.
+community for review. On its way: the localized content grows — the
+resources' own words (the descriptions, up to the models') are being
+harvested, translated and carried to the two languages of the
+interface. Planned next: the statistics home, the user menu (sign-in
+with Pollinations — visitors use their own balance, no key ever
+pasted), sync and display options, and key consumption. The try
+section already serves all four pages — text, images, audio and
+video, in alpha, all on the visitor's own balance.
 
 The public roadmap — what already lives, what is planned, what is
 anticipated — lives in this repository, at [`TODO.md`](TODO.md). The

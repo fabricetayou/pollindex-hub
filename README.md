@@ -34,7 +34,9 @@ PollIndex is young — a functional proof of concept, submitted to the
 community for review. On its way: the localized content grows — the
 resources' own words (the descriptions, up to the models') are being
 harvested, translated and carried to the two languages of the
-interface. Planned next: the statistics home, the user menu (sign-in
+interface; and the ground of the community feedback is laid — the
+notes and votes on each resource. Planned next: the statistics home,
+the user menu (sign-in
 with Pollinations — visitors use their own balance, no key ever
 pasted), sync and display options, and key consumption. The try
 section already serves all four pages — text, images, audio and
@@ -46,9 +48,9 @@ public release history — what each version of the app brought, one
 file per release — lives at [`VERSIONS/`](VERSIONS/).
 
 The anticipated ideas are open on purpose: export of search results
-(JSON, CSV, Excel, PDF), personal collections, community feedback and
-ratings on each resource. If one of them matters to you, say so here —
-the community's word weighs on what becomes of them.
+(JSON, CSV, Excel, PDF), personal collections. If one of them
+matters to you, say so here — the community's word weighs on what
+becomes of them.
 
 ## Say your word
 

@@ -8,7 +8,7 @@ internal, in the French `specs/` of the app repository. The anticipated
 entries are explorations, not commitments: their implementation is not
 yet planned, and the discussion is open.
 
-Last updated: 2026-12-29.
+Last updated: 2026-12-30.
 
 ## What already lives
 
@@ -63,6 +63,12 @@ Last updated: 2026-12-29.
   descriptions join the catalogue views, and the sync panel shows
   the localized count and the total size of the local data, plain
   to see.
+- **Community feedback** — the ground where the community's word on
+  each resource will live is laid: the votes' tables (the resources'
+  mirror, the votes — one per voter per resource — and the
+  aggregates: raw score, N, Wilson) and the two skeleton routes
+  answering the health; the write, the public synthesis and the
+  community panel follow with the coming releases.
 
 ## Planned
 
@@ -92,9 +98,6 @@ envisioned; the community's word weighs on what becomes of them.
 - **Collections** — gathering models, agents and applications into
   named, personal collections: a workspace of one's own, possibly
   shareable.
-- **Community feedback** — the community's word on each resource:
-  experience reports, ratings, signals to guide the choice — the
-  voice of the users on the catalogue.
 
 ## Contribute
 

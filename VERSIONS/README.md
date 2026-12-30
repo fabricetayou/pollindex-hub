@@ -10,6 +10,7 @@ and the two names never meet here. This folder is the community face
 of what shipped; the fine-grained tracking stays internal, in the
 app repository's French `specs/`.
 
+- [`0.12.0`](0.12.0.md) — the votes' harvest and synthesis
 - [`0.11.0`](0.11.0.md) — the notes' groundwork
 - [`0.10.0`](0.10.0.md) — the applications' dressing
 - [`0.9.0`](0.9.0.md) — the language of the sync, and audio & video tries

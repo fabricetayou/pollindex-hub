@@ -63,12 +63,16 @@ Last updated: 2026-12-30.
   descriptions join the catalogue views, and the sync panel shows
   the localized count and the total size of the local data, plain
   to see.
-- **Community feedback** — the ground where the community's word on
-  each resource will live is laid: the votes' tables (the resources'
-  mirror, the votes — one per voter per resource — and the
-  aggregates: raw score, N, Wilson) and the two skeleton routes
-  answering the health; the write, the public synthesis and the
-  community panel follow with the coming releases.
+- **Community feedback** — the community's word on each resource now
+  has its harvest and its synthesis: a note from 1 to 5 per voter per
+  resource (idempotent — a new note replaces the old, the voter counted
+  once), aggregated as raw score, N, mean and the Wilson lower bound of
+  the positive share; the public synthesis serves the aggregates alone
+  — never a textual feedback — under a periodic cache, carrying its
+  method and the warning (unverified user feedback, distinct from the
+  benchmarks — a score reads only with its number of votes). The
+  community panel — the reactions, comments and feedbacks per resource,
+  N and the warning displayed — follows with the coming releases.
 
 ## Planned
 

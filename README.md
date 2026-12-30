@@ -34,9 +34,9 @@ PollIndex is young — a functional proof of concept, submitted to the
 community for review. On its way: the localized content grows — the
 resources' own words (the descriptions, up to the models') are being
 harvested, translated and carried to the two languages of the
-interface; and the community feedback has its harvest — the votes
-on each resource are written and synthesized, the panel that shows
-them follows. Planned next: the statistics home,
+interface; and the community feedback lives — every resource's view
+carries its panel: the note, the aggregate under its warning, the
+comments and the feedback. Planned next: the statistics home,
 the user menu (sign-in
 with Pollinations — visitors use their own balance, no key ever
 pasted), sync and display options, and key consumption. The try

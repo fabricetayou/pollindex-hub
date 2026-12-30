@@ -70,9 +70,15 @@ Last updated: 2026-12-30.
   the positive share; the public synthesis serves the aggregates alone
   — never a textual feedback — under a periodic cache, carrying its
   method and the warning (unverified user feedback, distinct from the
-  benchmarks — a score reads only with its number of votes). The
-  community panel — the reactions, comments and feedbacks per resource,
-  N and the warning displayed — follows with the coming releases.
+  benchmarks — a score reads only with its number of votes).
+- **The community panel** — at the foot of every resource's view: the
+  note widget (a star per point, the visitor's note kept, its
+  withdrawal), the aggregate (mean, votes, Wilson, raw score) under the
+  warning, and the three tabs — all the reactions (the notes'
+  distribution), the comments and the feedback, each written from the
+  panel and read live. The visitor is counted once per device; the
+  signed-in account will join at the sign-in tour. The feedback's
+  finer structure and the moderation await the author's word.
 
 ## Planned
 

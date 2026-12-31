@@ -68,6 +68,13 @@ Last updated: 2026-12-30.
   it exists. A profile or a collection item opens the resource's view
   directly.
 
+- **"Continue with <app>" and the private blacklist** — beside the try
+  link of every model and agent, the link that continues with the
+  carrier app (the app of the week), the model preselected; the signed
+  visitor can forbid an app for a resource — it leaves their list of
+  the apps available for it — or restore it, the struck link telling.
+  The blacklist is private: it never travels in any public read.
+
 ## In progress
 
 - **The localized content** — the resources' own words join the two

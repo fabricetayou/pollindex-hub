@@ -42,8 +42,10 @@ resource's view carries its panel (the note, the aggregate under its
 warning, the comments and the feedback), the word is signed (the
 signer's name leading to their GitHub, an optional word supporting a
 note), every signer has a public profile and gathers resources into
-public or private collections, and the complete download carries it to
-the device. Planned next: the statistics home,
+public or private collections, the try link of every model and agent
+sits beside "Continue with <app>" (the carrier app, the model
+preselected — a private blacklist striking the forbidden ones), and
+the complete download carries it to the device. Planned next: the statistics home,
 the user menu (sign-in
 with Pollinations — visitors use their own balance, no key ever
 pasted), sync and display options, and key consumption. The try

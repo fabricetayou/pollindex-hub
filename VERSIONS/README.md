@@ -10,6 +10,7 @@ and the two names never meet here. This folder is the community face
 of what shipped; the fine-grained tracking stays internal, in the
 app repository's French `specs/`.
 
+- [`0.17.0`](0.17.0.md) — "Continue with <app>" and the private blacklist
 - [`0.16.0`](0.16.0.md) — the profiles and the collections
 - [`0.15.0`](0.15.0.md) — the signed word
 - [`0.14.0`](0.14.0.md) — the two-mode synchronization

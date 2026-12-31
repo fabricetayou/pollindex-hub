@@ -57,6 +57,17 @@ Last updated: 2026-12-30.
   model or agent view links its try page, the model preselected.
   Alpha.
 
+- **The profiles and the collections** — every signer has a public
+  profile (`/profile?u=<subject>`): the name as signed (leading to
+  GitHub), the notes and the words they signed (each leading to its
+  resource's view), the public collections alone. The signed visitor
+  gathers resources into collections — public or private — from any
+  resource's view (the community panel's picker) and rules them at
+  `/collections`: create, rename, change the visibility, delete, remove
+  an item; another's collection id answers 404, never telling whether
+  it exists. A profile or a collection item opens the resource's view
+  directly.
+
 ## In progress
 
 - **The localized content** — the resources' own words join the two

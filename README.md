@@ -53,9 +53,12 @@ account's name takes the guest's place at the header, the menu
 carrying the consumption (the session key's information, the Pollen
 balance, the recent detailed usage — sign-in with Pollinations,
 visitors use their own balance, no key ever pasted), the sync and
-display options, saved in the app. Planned next: the statistics
-home. The try section already serves all four pages — text, images,
-audio and video, in alpha, all on the visitor's own balance.
+display options, saved in the app — the light or dark theme among
+them, the dark one dressing the catalogue in plum night and the
+narrowest screens holding the header whole (two rows, no
+overflow). Planned next: the statistics home. The try section
+already serves all four pages — text, images, audio and video, in
+alpha, all on the visitor's own balance.
 
 The public roadmap — what already lives, what is planned, what is
 anticipated — lives in this repository, at [`TODO.md`](TODO.md). The

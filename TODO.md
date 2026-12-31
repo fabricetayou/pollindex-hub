@@ -98,8 +98,12 @@ Last updated: 2027-01-01.
   scope, the Pollinations-only or complete-base mode) and the
   **display options** (the card fields: the name and the id always
   stay, the owner, category, dates, safety and presence suites
-  follow the visitor's choice — everything on by default), all
-  saved in the app and ruled by the guest the same.
+  follow the visitor's choice — everything on by default; the
+  **theme**: the light dress of always or the dark one in plum
+  night, worn before the first paint), all saved in the app and
+  ruled by the guest the same. The narrowest screens hold the
+  header whole (two rows, no overflow) and the menu anchors under
+  it.
 
 ## In progress
 

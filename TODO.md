@@ -79,12 +79,16 @@ Last updated: 2026-12-30.
   benchmarks — a score reads only with its number of votes).
 - **The community panel** — at the foot of every resource's view: the
   note widget (a star per point, the visitor's note kept, its
-  withdrawal), the aggregate (mean, votes, Wilson, raw score) under the
-  warning, and the three tabs — all the reactions (the notes'
-  distribution), the comments and the feedback, each written from the
-  panel and read live. The visitor is counted once per device; the
-  signed-in account will join at the sign-in tour. The feedback's
-  finer structure and the moderation await the author's word.
+  withdrawal), an optional word joined to the note, the aggregate (mean,
+  votes, Wilson, raw score) under the warning, and the three tabs — all
+  the reactions (the notes' distribution and the signed notes: the
+  signer's name leading to the profile), the comments and the feedback,
+  each written from the panel and read live. The word is signed: the
+  visitor signs in through the official Pollinations connect flow on the
+  home page (the `profile` scope asked at the consent screen), the
+  session carries the notes and the words, a guest is invited to sign
+  in. The feedback's finer structure and the moderation await the
+  author's word.
 
 ## Planned
 

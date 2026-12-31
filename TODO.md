@@ -22,7 +22,13 @@ Last updated: 2026-12-30.
   language — the localized descriptions of the interface's own tongue
   alone are kept (the source tongue holds none: its words already
   serve), the total weight follows; switching the language warns that
-  the next sync will run for the newly chosen one.
+  the next sync will run for the newly chosen one. Two modes live at
+  the engine: the Pollinations data alone (the default) and the
+  complete base — Pollinations and the community's notes, aggregates
+  and newest words, kept on the device under a texts' budget (half a
+  megabyte, the oldest words leaving first) so every resource's panel
+  serves its notes and words offline; the mode joins the interval and
+  the language scope at the coming user menu.
 - **The applications, dressed** — the app of the week and the community
   directory join the models and agents: their field-by-field search
   panel serving both pools (owner, category, platform, language, BYOP,

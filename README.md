@@ -24,7 +24,10 @@ browsable catalogue, stored on your device:
 - **Offline first** — the three public Pollinations sources are fetched
   and stored in IndexedDB on the device (every 2 hours by default,
   resumed when the network returns); the catalogue keeps reading
-  offline, in the browser or installed as an app.
+  offline, in the browser or installed as an app. A second mode
+  downloads the complete base — the community's notes, aggregates and
+  newest words too, kept under a texts' budget — so every resource's
+  panel serves the community's word offline as well.
 - **Bilingual** — the interface opens in English by default; French is
   one click away, and the chosen language persists in the URL.
 
@@ -34,9 +37,10 @@ PollIndex is young — a functional proof of concept, submitted to the
 community for review. On its way: the localized content grows — the
 resources' own words (the descriptions, up to the models') are being
 harvested, translated and carried to the two languages of the
-interface; and the community feedback lives — every resource's view
-carries its panel: the note, the aggregate under its warning, the
-comments and the feedback. Planned next: the statistics home,
+interface; and the community feedback lives end to end — every
+resource's view carries its panel (the note, the aggregate under its
+warning, the comments and the feedback), and the complete download
+carries it to the device. Planned next: the statistics home,
 the user menu (sign-in
 with Pollinations — visitors use their own balance, no key ever
 pasted), sync and display options, and key consumption. The try

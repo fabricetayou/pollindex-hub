@@ -8,7 +8,7 @@ internal, in the French `specs/` of the app repository. The anticipated
 entries are explorations, not commitments: their implementation is not
 yet planned, and the discussion is open.
 
-Last updated: 2026-12-30.
+Last updated: 2026-12-31.
 
 ## What already lives
 
@@ -74,6 +74,17 @@ Last updated: 2026-12-30.
   visitor can forbid an app for a resource — it leaves their list of
   the apps available for it — or restore it, the struck link telling.
   The blacklist is private: it never travels in any public read.
+
+- **The appearance submission** — the developer's page at `/submit`,
+  linked under the applications page's intro: the check first (is your
+  application already there? — the search serves the synchronized
+  catalogue, matching the name or the address of both pools, the
+  directory and the weekly top; each match opens its view and names its
+  source), then the two channels — the official Pollinations submission
+  form upstream (a new application joins the directory there, the next
+  synchronization carrying it into the catalogue) and this hub's
+  "application information" template (a wrong or stale field once
+  listed; the two sources join by the application's URL).
 
 ## In progress
 

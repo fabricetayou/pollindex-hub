@@ -44,8 +44,11 @@ signer's name leading to their GitHub, an optional word supporting a
 note), every signer has a public profile and gathers resources into
 public or private collections, the try link of every model and agent
 sits beside "Continue with <app>" (the carrier app, the model
-preselected — a private blacklist striking the forbidden ones), and
-the complete download carries it to the device. Planned next: the statistics home,
+preselected — a private blacklist striking the forbidden ones), the
+complete download carries it to the device, and the appearance
+submission serves the developer (the page at `/submit`: the
+catalogue check, the official upstream submission form, this hub's
+application information template). Planned next: the statistics home,
 the user menu (sign-in
 with Pollinations — visitors use their own balance, no key ever
 pasted), sync and display options, and key consumption. The try

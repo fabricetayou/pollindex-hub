@@ -8,7 +8,7 @@ internal, in the French `specs/` of the app repository. The anticipated
 entries are explorations, not commitments: their implementation is not
 yet planned, and the discussion is open.
 
-Last updated: 2026-12-31.
+Last updated: 2027-01-01.
 
 ## What already lives
 
@@ -27,8 +27,8 @@ Last updated: 2026-12-31.
   complete base — Pollinations and the community's notes, aggregates
   and newest words, kept on the device under a texts' budget (half a
   megabyte, the oldest words leaving first) so every resource's panel
-  serves its notes and words offline; the mode joins the interval and
-  the language scope at the coming user menu.
+  serves its notes and words offline. The interval, the language
+  scope and the mode rule at the user menu, saved in the app.
 - **The applications, dressed** — the app of the week and the community
   directory join the models and agents: their field-by-field search
   panel serving both pools (owner, category, platform, language, BYOP,
@@ -86,6 +86,21 @@ Last updated: 2026-12-31.
   "application information" template (a wrong or stale field once
   listed; the two sources join by the application's URL).
 
+- **The user menu** — the signed-in account's name takes the guest's
+  place at the header; the menu carries the account (the GitHub link,
+  "My profile", "My collections"), the **consumption** — the session
+  key's own information (name, type, expiry, budget), the Pollen
+  balance and the recent detailed usage, read from the platform with
+  the visitor's own session (the consent asking to read it since
+  this release; a session signed before stays gracefully limited and
+  the menu invites to sign in again) —, the **synchronization
+  options** (the interval from 10 minutes to 7 days, the language
+  scope, the Pollinations-only or complete-base mode) and the
+  **display options** (the card fields: the name and the id always
+  stay, the owner, category, dates, safety and presence suites
+  follow the visitor's choice — everything on by default), all
+  saved in the app and ruled by the guest the same.
+
 ## In progress
 
 - **The localized content** — the resources' own words join the two
@@ -123,16 +138,6 @@ Last updated: 2026-12-31.
 
 - **Statistics** — the home gains the detailed statistics of the
   platform, fed by the synchronized data.
-- **The user menu** — the signed-in account taking the guest’s place
-  at the header, the menu carrying the options, saved in the app
-  (the sign-in itself already lives).
-- **Synchronization options** — the interval and the language scope,
-  ruled from the user menu (2-hour default, the chosen language by
-  default — the engine already holds both).
-- **Display options** — the card fields become configurable: fields
-  locked, fields added.
-- **Key consumption** — the key information view, the detailed usage
-  included.
 - **More languages** — the localization grows beyond French and
   English.
 

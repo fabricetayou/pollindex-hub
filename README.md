@@ -48,12 +48,14 @@ preselected — a private blacklist striking the forbidden ones), the
 complete download carries it to the device, and the appearance
 submission serves the developer (the page at `/submit`: the
 catalogue check, the official upstream submission form, this hub's
-application information template). Planned next: the statistics home,
-the user menu (sign-in
-with Pollinations — visitors use their own balance, no key ever
-pasted), sync and display options, and key consumption. The try
-section already serves all four pages — text, images, audio and
-video, in alpha, all on the visitor's own balance.
+application information template). The user menu lives: the signed
+account's name takes the guest's place at the header, the menu
+carrying the consumption (the session key's information, the Pollen
+balance, the recent detailed usage — sign-in with Pollinations,
+visitors use their own balance, no key ever pasted), the sync and
+display options, saved in the app. Planned next: the statistics
+home. The try section already serves all four pages — text, images,
+audio and video, in alpha, all on the visitor's own balance.
 
 The public roadmap — what already lives, what is planned, what is
 anticipated — lives in this repository, at [`TODO.md`](TODO.md). The

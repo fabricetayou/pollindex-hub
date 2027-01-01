@@ -126,6 +126,21 @@ Last updated: 2027-01-01.
   degraded on the other); a missing source fails the passage
   without writing anything.
 
+- **The About menu and the contact** — the Resources page left: its
+  menu opens on click and closes at the chosen type (the same
+  mechanics for every submenu — a click elsewhere, Escape or a
+  navigation closes it too). The **About** menu carries *Pollindex*
+  — `About PollIndex`, ten sections drawn from the whole project:
+  what it is, where its data comes from, the Pollinations account and
+  the tries, what the app keeps (no cookie, no tracker, no
+  advertising; the community’s word and the aggregates on the
+  server, the catalogue on the device), the community’s word, the
+  conditions of use, the terms of service, the version in force —
+  and *Contact* — the five issue forms of this hub with the list
+  gathering them, the specific links (the app live, the upstream app
+  submission, the platform’s own issues), what does not belong here,
+  the conduct and the global contact.
+
 ## In progress
 
 - **The localized content** — the resources' own words join the two

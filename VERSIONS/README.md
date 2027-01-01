@@ -10,6 +10,7 @@ and the two names never meet here. This folder is the community face
 of what shipped; the fine-grained tracking stays internal, in the
 app repository's French `specs/`.
 
+- [`0.21.0`](0.21.0.md) — the statistics page and the change tracking
 - [`0.20.0`](0.20.0.md) — the theme and the narrow screen
 - [`0.19.0`](0.19.0.md) — the user menu
 - [`0.18.0`](0.18.0.md) — the appearance submission and the production key

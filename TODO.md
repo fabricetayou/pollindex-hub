@@ -105,6 +105,27 @@ Last updated: 2027-01-01.
   header whole (two rows, no overflow) and the menu anchors under
   it.
 
+- **The home and the statistics** — the home is a landing: a hero on
+  the deep plum (the brand, the word, two calls, the totals of the
+  catalogue in gold numerals), the movement band telling the last
+  passage of the **change tracking** (the chips of its movements,
+  each leading to the section that lists its resources), the three
+  doors of the catalogue, the official sign-in. The statistics have
+  their own page at `/statistics` (the entry at the menu stands
+  after “Try”): the totals of the last passage, its movements listed
+  section by section — the new and the gone of each pool, the ones
+  back in service and the ones that went down, each present resource
+  leading to its view —, the history of the passages, and what the
+  device holds (the synchronization panel). The **change tracking**
+  passes about once an hour with the harvest: the Pollinations
+  sources are compared to the mirror of the previous passage and
+  what moved is written in an extensible table — the flat numbers
+  and the lists of the moved resources, in two JSONB objects a new
+  metric or a new movement extends without the schema moving. The
+  health is the source’s own status (healthy on one side, down or
+  degraded on the other); a missing source fails the passage
+  without writing anything.
+
 ## In progress
 
 - **The localized content** — the resources' own words join the two
@@ -140,8 +161,10 @@ Last updated: 2027-01-01.
 
 ## Planned
 
-- **Statistics** — the home gains the detailed statistics of the
-  platform, fed by the synchronized data.
+- **The graphs of the changes** — the change tracking keeps one row
+  per passage that moved the catalogue; the graphs (the totals over
+  time, the movements by period) will read them on the statistics
+  page.
 - **More languages** — the localization grows beyond French and
   English.
 

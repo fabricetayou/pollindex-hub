@@ -56,9 +56,14 @@ visitors use their own balance, no key ever pasted), the sync and
 display options, saved in the app — the light or dark theme among
 them, the dark one dressing the catalogue in plum night and the
 narrowest screens holding the header whole (two rows, no
-overflow). Planned next: the statistics home. The try section
-already serves all four pages — text, images, audio and video, in
-alpha, all on the visitor's own balance.
+overflow). The home is a landing — the totals of the catalogue and
+the movement of its last passage, told by the change tracking that
+passes about once an hour — and the statistics have their own page
+(`/statistics`): the totals, the movements listed resource by
+resource, the history of the passages. Planned next: the graphs of
+the changes. The try section already serves all four pages — text,
+images, audio and video, in alpha, all on the visitor's own
+balance.
 
 The public roadmap — what already lives, what is planned, what is
 anticipated — lives in this repository, at [`TODO.md`](TODO.md). The

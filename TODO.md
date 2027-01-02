@@ -141,6 +141,18 @@ Last updated: 2027-01-01.
   submission, the platform’s own issues), what does not belong here,
   the conduct and the global contact.
 
+- **The feeds** — two RSS feeds serve from the change tracking, linked
+  at the footer after the release: the **movements** (every passage that
+  moved the catalogue, the listed resources, the links to the sections)
+  and the **models** — the changes of the models and agents (new,
+  changed with the fields that moved, gone, back in service, went
+  down). The list of followed models lives in the feed’s address
+  (`?ids=…`): a single model is a list of one, the choice is made in
+  the reader; every model’s view carries its own feed’s address. Ten
+  watched fields (the price, the description, the context, the
+  modalities, the endpoints, the tools, the reasoning, the paid mark)
+  are kept at each passage and compared at the next.
+
 ## In progress
 
 - **The localized content** — the resources' own words join the two

@@ -39,8 +39,11 @@ Last updated: 2027-01-01.
   offline.
 - **The PWA shell** — installable, precached; the PollIndex identity,
   the version and the release date at the footer, the language kept
-  persistent in the URL — the interface opening in English by default,
-  French one click away.
+  persistent in the URL — the interface speaking nine tongues
+  (French, English, Spanish, German, Hindi, Italian, Arabic, Chinese,
+  Japanese), English by default, the footer choosing among them, the
+  document following the tongue and its direction (Arabic from right
+  to left).
 - **The Pollinations sign-in** — the official connect flow (BYOP) on
   the home page: the app presents itself with its app key, each
   visitor signs in to their own Pollinations account and spends from
@@ -192,8 +195,9 @@ Last updated: 2027-01-01.
   per passage that moved the catalogue; the graphs (the totals over
   time, the movements by period) will read them on the statistics
   page.
-- **More languages** — the localization grows beyond French and
-  English.
+- **The resources’ own translations** — the localization pipeline
+  translates the descriptions into French today; the other tongues
+  of the interface will receive theirs.
 
 ## Anticipated
 

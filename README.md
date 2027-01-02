@@ -68,8 +68,10 @@ feeds serve the change tracking — the catalogue’s movements and the
 models you choose to follow, from the footer. The interface speaks
 nine tongues — French, English, Spanish, German, Hindi, Italian,
 Arabic, Chinese and Japanese — chosen at the footer, the document
-following the tongue (Arabic reads from right to left). Planned
-next: the graphs of the changes. The try section already
+following the tongue (Arabic reads from right to left). The
+history of the passages reads in two figures on the statistics page
+— the totals over time and the movements by passage. Planned
+next: the resources’ own translations. The try section already
 serves all four pages — text, images, audio and video, in alpha, all
 on the visitor's own balance.
 

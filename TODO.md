@@ -155,6 +155,12 @@ Last updated: 2027-01-01.
   watched fields (the price, the description, the context, the
   modalities, the endpoints, the tools, the reasoning, the paid mark)
   are kept at each passage and compared at the next.
+- **The graphs of the changes** — the history of the passages reads in
+  two figures on the statistics page: the catalogue’s totals over time
+  (three lines, a point per passage) and the movements by passage
+  (stacked bars — additions, recoveries, changes, failures,
+  departures), drawn in SVG with no dependency, the tooltips carrying
+  the numbers, the colours following the theme, in nine tongues.
 
 ## In progress
 
@@ -191,10 +197,6 @@ Last updated: 2027-01-01.
 
 ## Planned
 
-- **The graphs of the changes** — the change tracking keeps one row
-  per passage that moved the catalogue; the graphs (the totals over
-  time, the movements by period) will read them on the statistics
-  page.
 - **The resources’ own translations** — the localization pipeline
   translates the descriptions into French today; the other tongues
   of the interface will receive theirs.

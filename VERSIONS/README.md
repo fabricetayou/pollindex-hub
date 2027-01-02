@@ -10,6 +10,7 @@ and the two names never meet here. This folder is the community face
 of what shipped; the fine-grained tracking stays internal, in the
 app repository's French `specs/`.
 
+- [`0.26.0`](0.26.0.md) — the graphs of the tracking
 - [`0.25.0`](0.25.0.md) — the code's tongue
 - [`0.24.0`](0.24.0.md) — the nine tongues
 - [`0.23.0`](0.23.0.md) — the feeds
